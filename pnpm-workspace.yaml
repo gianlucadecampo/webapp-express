@@ -1,0 +1,9 @@
+allowBuilds:
+  builds: true
+permissions:
+  '@prisma/engines':
+    build: true
+  builds:
+    skills: true
+  prisma:
+    build: true
